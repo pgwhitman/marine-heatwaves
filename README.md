@@ -1,12 +1,12 @@
-## Code to solve the shallow water equations to study marine heatwaves
+# Code to solve the shallow water equations to study marine heatwaves
 
-# Change to run different sims:
+## Change to run different sims:
 
 - initial_conditions.py : Adjust this to run main.py for different I.C.s  
 - main.py : Run this  
 - config.py : Simulation and non-state variables defined
 
-# Other files:
+## Other files:
 
 - grid.py : creates grid structures  
 - model.py : The update which occurs at a timestep  
