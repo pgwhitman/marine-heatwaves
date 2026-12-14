@@ -97,7 +97,7 @@ class Model:
         omega_yface = corner_to_yface(omega)
 
         # --------------------------------------------------
-        # 4. Construct H and A at cell centres
+        # 4. Construct H (potential) and A (coefficient of grad gamma^2) at cell centres
         # --------------------------------------------------
 
         u_cell = xface_to_cell(u)
@@ -123,11 +123,7 @@ class Model:
 
         A_xface = cell_to_xface(A)
 
-        u_t = (
-            v_xface * omega_xface
-            - H_x
-            + A_xface * gamma_squared_x
-        ) / eps
+        u_t = (v_xface * omega_xface - H_x + A_xface * gamma_squared_x) / eps
 
         # --------------------------------------------------
         # 6. Momentum equation: y-component
